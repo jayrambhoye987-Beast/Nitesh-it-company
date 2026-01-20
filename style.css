@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f446f8;
+}
+
+header {
+    background: #0b5ed7;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #222;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: black;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 40px;
+    text-align: center;
+    background: white;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+#services .box {
+    background: #0b5ed7;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
